@@ -1,25 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
+    <!-- Fetch -->
+    <remote
+        name="gitlab-camera"
+        fetch="https://gitlab.com" />
+
     <!-- Device Trees -->
     <project
         name="Nafiss-Android-Stuff/android_device_xiaomi_sm8250-common"
         path="device/xiaomi/sm8250-common"
         remote="github"
-        revision="17" />
+        revision="17-richtap" />
 
     <project
         name="Nafiss-Android-Stuff/android_device_xiaomi_alioth"
         path="device/xiaomi/alioth"
         remote="github"
-        revision="lineage-24.0" />
+        revision="lineage-24.0-richtap" />
 
     <!-- Vendor Trees -->
     <project
         name="Nafiss-Android-Stuff/android_vendor_xiaomi_alioth"
         path="vendor/xiaomi/alioth"
         remote="github"
-        revision="lineage-24.0" />
+        revision="lineage-24.0-richtap" />
 
     <project
         name="Nafiss-Android-Stuff/android_vendor_xiaomi_sm8250-common"
@@ -32,7 +37,7 @@
         name="Nafiss-Android-Stuff/android_hardware_xiaomi"
         path="hardware/xiaomi"
         remote="github"
-        revision="lineage-24.0" />
+        revision="lineage-24.0-richtap" />
 
     <!-- Dolby -->
     <project
@@ -43,7 +48,7 @@
 
     <!-- Kernel -->
     <project
-        name="Tsaritsa-Prjkt/android_kernel_xiaomi_sm8250"
+        name="Sanjis-Android-Playground/android_kernel_xiaomi_sm8250"
         path="kernel/xiaomi/sm8250"
         remote="github"
         revision="lineage-24.0" />
@@ -58,12 +63,12 @@
     <project
         name="johnmart19/vendor_xiaomi_camera"
         path="vendor/xiaomi/camera"
-        remote="gitlab"
+        remote="gitlab-camera"
         revision="aosp-17" />
 
     <!-- GameBar -->
     <project
-        name="Nafis905/packages_apps_GameBar"
+        name="Nafiss-Android-Stuff/packages_apps_GameBar"
         path="packages/apps/GameBar"
         remote="github"
         revision="lineage-24.0" />

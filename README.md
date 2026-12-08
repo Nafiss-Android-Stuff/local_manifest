@@ -7,7 +7,7 @@
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Nafiss-Android-Stuff/local_manifest.git -b 17 .repo/local_manifests
+git clone https://github.com/Nafiss-Android-Stuff/local_manifest.git -b 17-richtap .repo/local_manifests
 ```
 
 ### 2. Sync source
