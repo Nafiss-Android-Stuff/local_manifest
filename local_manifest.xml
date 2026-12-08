@@ -36,17 +36,17 @@
 
     <!-- Dolby -->
     <project
-        name="Tsaritsa-Prjkt/android_hardware_dolby"
+        name="Nafiss-Android-Stuff/android_hardware_dolby"
         path="hardware/dolby"
         remote="github"
-        revision="lineage-24.0" />
+        revision="17" />
 
     <!-- Kernel -->
     <project
-        name="TIMISONG-dev/kernel_xiaomi_sm8250"
+        name="Tsaritsa-Prjkt/android_kernel_xiaomi_sm8250"
         path="kernel/xiaomi/sm8250"
         remote="github"
-        revision="magictime-new" />
+        revision="lineage-24.0" />
 
     <!-- Camera -->
     <project
@@ -66,6 +66,6 @@
         name="Nafis905/packages_apps_GameBar"
         path="packages/apps/GameBar"
         remote="github"
-        revision="17" />
+        revision="lineage-24.0" />
 
 </manifest>
