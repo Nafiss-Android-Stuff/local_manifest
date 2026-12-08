@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
+    <!-- Fetch -->
+    <remote
+        name="gitlab-camera"
+        fetch="https://gitlab.com/" />
+
     <!-- Device Trees -->
     <project
         name="Nafiss-Android-Stuff/android_device_xiaomi_sm8250-common"
@@ -58,12 +63,12 @@
     <project
         name="johnmart19/vendor_xiaomi_camera"
         path="vendor/xiaomi/camera"
-        remote="gitlab"
+        remote="gitlab-camera"
         revision="aosp-17" />
 
     <!-- GameBar -->
     <project
-        name="Nafis905/packages_apps_GameBar"
+        name="Nafiss-Android-Stuff/packages_apps_GameBar"
         path="packages/apps/GameBar"
         remote="github"
         revision="lineage-24.0" />
