@@ -48,10 +48,10 @@
 
     <!-- Kernel -->
     <project
-        name="Sanjis-Android-Playground/android_kernel_xiaomi_sm8250"
+        name="Nafiss-Android-Stuff/kernel_xiaomi_sm8250"
         path="kernel/xiaomi/sm8250"
         remote="github"
-        revision="lineage-24.0" />
+        revision="magictime-new" />
 
     <!-- Camera -->
     <project
