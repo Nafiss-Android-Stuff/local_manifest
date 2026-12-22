@@ -11,20 +11,20 @@
         name="Nafiss-Android-Stuff/android_device_xiaomi_sm8250-common"
         path="device/xiaomi/sm8250-common"
         remote="github"
-        revision="17" />
+        revision="Hertzify-17" />
 
     <project
         name="Nafiss-Android-Stuff/android_device_xiaomi_alioth"
         path="device/xiaomi/alioth"
         remote="github"
-        revision="lineage-24.0" />
+        revision="temp" />
 
     <!-- Vendor Trees -->
     <project
         name="Nafiss-Android-Stuff/android_vendor_xiaomi_alioth"
         path="vendor/xiaomi/alioth"
         remote="github"
-        revision="lineage-24.0" />
+        revision="temp" />
 
     <project
         name="Nafiss-Android-Stuff/android_vendor_xiaomi_sm8250-common"
