@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
-    <!-- Fetch -->
+    <!-- Remote -->
     <remote
         name="gitlab-camera"
         fetch="https://gitlab.com/" />
@@ -16,6 +16,11 @@
     <project
         name="Nafiss-Android-Stuff/android_device_xiaomi_alioth"
         path="device/xiaomi/alioth"
+        remote="github"
+        revision="lineage-24.0" />
+
+    <project name="LineageOS/android_device_lineage_atv"
+        path="device/lineage/atv"
         remote="github"
         revision="lineage-24.0" />
 
