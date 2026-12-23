@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
-    <!-- Fetch -->
+    <!-- Remote -->
     <remote
         name="gitlab-camera"
         fetch="https://gitlab.com" />
@@ -18,6 +18,10 @@
         path="device/xiaomi/alioth"
         remote="github"
         revision="lineage-24.0-richtap" />
+
+    <project name="LineageOS/android_device_lineage_atv"
+         path="device/lineage/atv"
+         revision="lineage-24.0" />
 
     <!-- Vendor Trees -->
     <project
