@@ -21,6 +21,7 @@
 
     <project name="LineageOS/android_device_lineage_atv"
          path="device/lineage/atv"
+         remote="github"
          revision="lineage-24.0" />
 
     <!-- Vendor Trees -->
