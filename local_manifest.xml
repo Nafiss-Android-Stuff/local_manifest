@@ -17,7 +17,7 @@
         name="Nafiss-Android-Stuff/android_device_xiaomi_alioth"
         path="device/xiaomi/alioth"
         remote="github"
-        revision="temp" />
+        revision="Hertzify-17" />
 
     <project name="LineageOS/android_device_lineage_atv"
          path="device/lineage/atv"
@@ -28,7 +28,7 @@
         name="Nafiss-Android-Stuff/android_vendor_xiaomi_alioth"
         path="vendor/xiaomi/alioth"
         remote="github"
-        revision="temp" />
+        revision="17" />
 
     <project
         name="Nafiss-Android-Stuff/android_vendor_xiaomi_sm8250-common"
@@ -52,10 +52,10 @@
 
     <!-- Kernel -->
     <project
-        name="Tsaritsa-Prjkt/android_kernel_xiaomi_sm8250"
+        name="Nafiss-Android-Stuff/kernel_xiaomi_sm8250"
         path="kernel/xiaomi/sm8250"
         remote="github"
-        revision="lineage-24.0" />
+        revision="magictime-new" />
 
     <!-- Camera -->
     <project
