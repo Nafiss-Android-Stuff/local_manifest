@@ -17,7 +17,7 @@
         name="Nafiss-Android-Stuff/android_device_xiaomi_alioth"
         path="device/xiaomi/alioth"
         remote="github"
-        revision="lineage-24.0" />
+        revision="17" />
 
     <project name="LineageOS/android_device_lineage_atv"
         path="device/lineage/atv"
@@ -29,7 +29,7 @@
         name="Nafiss-Android-Stuff/android_vendor_xiaomi_alioth"
         path="vendor/xiaomi/alioth"
         remote="github"
-        revision="lineage-24.0" />
+        revision="17" />
 
     <project
         name="Nafiss-Android-Stuff/android_vendor_xiaomi_sm8250-common"
